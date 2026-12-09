@@ -13,6 +13,7 @@
   --ink-strong: #1c1a15;     /* headings, icons */
   --muted: #75705f;          /* meta, dates, descriptions */
   --accent: #dfab01;         /* bars, badges, selection */
+  --on-accent: #1c1a15;      /* text on accent fills (same in both schemes) */
   --accent-badge-hover: #c99f01;
   --tag-bg: rgba(223, 171, 1, .14);
   --tag-bg-hover: rgba(223, 171, 1, .26);
@@ -304,23 +305,25 @@ h6 {
   margin-top: 0;
 }
 
-/* Outbound action chips, on-palette in both colour schemes */
-.media-action {
+/* Outbound action buttons, on-palette in both colour schemes.
+   Scoped above .container a so the generic link colour can't override the fill. */
+.container .media-action {
   display: inline-block;
-  font-size: .85rem;
-  font-weight: 500;
-  padding: .3rem .8rem;
-  border: 1px solid var(--form-border);
-  border-radius: 50rem;
-  color: var(--link);
-  background: transparent;
+  font-size: .9rem;
+  font-weight: 600;
+  padding: .55rem 1.2rem;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  color: var(--on-accent);
+  background: var(--accent);
+  text-decoration: none;
 }
 
-.media-action:hover,
-.media-action:focus {
-  color: var(--link-hover);
-  border-color: var(--link);
-  background: var(--tag-bg);
+.container .media-action:hover,
+.container .media-action:focus {
+  color: var(--on-accent);
+  border-color: var(--accent-badge-hover);
+  background: var(--accent-badge-hover);
   text-decoration: none;
 }
 

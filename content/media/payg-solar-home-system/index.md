@@ -9,7 +9,7 @@ venue: "Appropriate Technology - Volume 40, No 3, Page 26"
 description: "Paper on the development of a PAYG solar home system, including technical and business model challenges."
 tags: [solar, off-grid]
 links:
-  - { label: "📝 Download", url: "/files/Appropriate_Technology_-_Volume_40.pdf" }
+  - { label: "Download", url: "/files/Appropriate_Technology_-_Volume_40.pdf" }
 ---
 
 Paper on the development of a 'pay as you go' solar home system, including technical and business model challenges.
